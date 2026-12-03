@@ -74,6 +74,9 @@ de memoria.
 - **Usuarios:** el primero que se registra es el administrador; los demás piden cuenta y
   el administrador los aprueba. Cada uno ve solo sus QR.
 - **Copia de seguridad:** exporta e importa todo (QR, logos y plantillas) en un archivo.
+- **Cambio rápido de usuario:** las cuentas se recuerdan en el dispositivo y se cambia con un toque desde tu foto.
+- **Código de recuperación:** si olvidas el usuario o la contraseña, recuperas la cuenta con tu código.
+- **Novedades:** después de cada actualización sale una ventana con lo nuevo de esa versión.
 - **App para Android** (APK) para entrar con tu usuario desde el móvil, en casa o fuera.
   También se instala como app en el móvil y el PC desde el navegador (PWA), con atajos de
   teclado, deshacer y rehacer.
@@ -190,6 +193,10 @@ Spanish texts) and the public pages in `app/i18n.py`.
 | **Ajustes**: dirección pública, marca y usuarios | **Pantalla de entrada** |
 | <img src="docs/capturas/mascota-ficha.png" width="300" alt="Ficha de la mascota"> | <img src="docs/capturas/compartido.png" width="300" alt="Página para compartir"> <img src="docs/capturas/pin.png" width="300" alt="Página del PIN"> |
 | **Ficha de la mascota** que ve quien la encuentra | **Página pública** de un QR compartido y **página del PIN** |
+| ![Cambio rápido de usuario](docs/capturas/cambio-usuario.png) | ![Elegir cuenta](docs/capturas/elegir-cuenta.png) |
+| **Cambio rápido de usuario** desde tu foto | **Elige una cuenta** recordada al entrar |
+| ![Novedades](docs/capturas/novedades.png) | |
+| **Novedades** al actualizar | |
 
 </details>
 
